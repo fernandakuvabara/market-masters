@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Market Masters — Marketing Analytics e Growth</title>
+  <meta name="description" content="O ecossistema de educação e consultoria em Marketing Analytics e Growth que reúne os profissionais mais analíticos do Brasil." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="wf-ribbon">Wireframe de experiência · escala de cinza · sem cor, sem 3D, sem Creato Display ainda · foco em estrutura, ritmo e movimento</div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- luz monocromática só para leitura de profundidade e composição -->
+  <div class="ambient" aria-hidden="true">
+    <span class="glow glow-1"></span>
+    <span class="glow glow-2"></span>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav-logo"><span class="ph-mark">[logo]</span> Market&nbsp;Masters</a>
+    <!-- .nav-menu: display:contents no desktop (não afeta o layout do header,
+         logo|links|CTA seguem em linha). No mobile vira o painel do menu
+         hambúrguer: links empilhados no meio, CTA no fim. -->
+    <div class="nav-menu">
+      <nav class="nav-links" aria-label="Navegação">
+        <a href="#programas">Programas</a>
+        <a href="#in-company">In-Company</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="#contato" class="nav-cta"><span>Falar com um consultor</span></a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" id="hero" data-sec="01 · Hero">
+      <!-- Vídeo de fundo: MESMO vídeo do Contato (Library 657426 / Video 8aecbd81),
+           mesma técnica (cover via container-query units, P&B, baixa opacidade, scrim
+           por cima). Única diferença pro Contato: começa em 15:00 (t=900). Substitui o
+           antigo glow roxo (.hero::after, removido). Fica ATRÁS de todo o conteúdo e do
+           3D (z-index 0 + primeiro no DOM). -->
+      <div class="hero-videowrap" aria-hidden="true">
+        <iframe class="hero-video"
+                src="https://iframe.mediadelivery.net/embed/657426/8aecbd81-2ab2-450f-9bb0-94ebc822fb10?autoplay=true&loop=true&muted=true&preload=true&controls=false&t=900"
+                loading="lazy" title="" tabindex="-1"
+                allow="autoplay; encrypted-media; accelerometer; gyroscope;"></iframe>
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-left">
+        <h1 class="hero-title">
+          <span class="line"><span>Para quem já</span></span>
+          <span class="line"><span>chegou longe</span></span>
+          <span class="grad">
+            <span class="line"><span>e quer ir</span></span>
+            <span class="line"><span>mais além.</span></span>
+          </span>
+        </h1>
+
+        <p class="hero-lede">
+          O ecossistema de educação e consultoria em Marketing Analytics e Growth que reúne
+          os profissionais mais analíticos do Brasil. Programas reconhecidos pelo MEC,
+          professores que ainda vivem o mercado e uma rede para o resto da&nbsp;carreira.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contato" class="btn btn-solid"><span>Conhecer os programas</span></a>
+          <a href="#contato" class="btn btn-line">Falar com um consultor</a>
+        </div>
+      </div>
+
+      <div class="marquee" aria-label="Onde estão nossos alunos">
+        <div class="marquee-track">
+          <img class="brand-logo brand-logo--compact" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045151/Container_vbmzmu.svg" alt="" loading="lazy">
+          <img class="brand-logo brand-logo--compact brand-logo--nubank" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045149/Nubank_logo_2021_1_nlvmqx.svg" alt="Nubank" loading="lazy">
+          <img class="brand-logo brand-logo--compact brand-logo--n99" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045150/Logotipo_da_99_1_nzdzgw.svg" alt="99" loading="lazy">
+          <img class="brand-logo brand-logo--zippi" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045149/Zippi_idiHO-2rTA_0_1_l7r7fq.svg" alt="Zippi" loading="lazy">
+          <img class="brand-logo brand-logo--meta" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045149/Meta_Platforms_Inc._logo_1_k4rn03.svg" alt="Meta" loading="lazy">
+          <img class="brand-logo" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045148/Microsoft_hnf2sc.svg" alt="Microsoft" loading="lazy">
+          <img class="brand-logo brand-logo--google" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045148/Google_2015_logo_1_dqs2ar.svg" alt="Google" loading="lazy">
+          <img class="brand-logo brand-logo--treble" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045147/Logo-Horizontal-black_1_hril2c.svg" alt="" loading="lazy">
+          <img class="brand-logo" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045147/Adobe_nrjgf6.svg" alt="Adobe" loading="lazy">
+          <img class="brand-logo" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045147/Dropbox_logo_2017_1_wwrnmr.svg" alt="Dropbox" loading="lazy">
+          <img class="brand-logo" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045147/HubSpot_Logo_1_fcppqu.svg" alt="HubSpot" loading="lazy">
+          <span class="marquee-dup" aria-hidden="true">
+          <img class="brand-logo brand-logo--compact" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045151/Container_vbmzmu.svg" alt="" loading="lazy">
+          <img class="brand-logo brand-logo--compact brand-logo--nubank" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045149/Nubank_logo_2021_1_nlvmqx.svg" alt="" loading="lazy">
+          <img class="brand-logo brand-logo--compact brand-logo--n99" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045150/Logotipo_da_99_1_nzdzgw.svg" alt="" loading="lazy">
+          <img class="brand-logo brand-logo--zippi" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045149/Zippi_idiHO-2rTA_0_1_l7r7fq.svg" alt="" loading="lazy">
+          <img class="brand-logo brand-logo--meta" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045149/Meta_Platforms_Inc._logo_1_k4rn03.svg" alt="" loading="lazy">
+          <img class="brand-logo" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045148/Microsoft_hnf2sc.svg" alt="" loading="lazy">
+          <img class="brand-logo brand-logo--google" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045148/Google_2015_logo_1_dqs2ar.svg" alt="" loading="lazy">
+          <img class="brand-logo brand-logo--treble" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045147/Logo-Horizontal-black_1_hril2c.svg" alt="" loading="lazy">
+          <img class="brand-logo" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045147/Adobe_nrjgf6.svg" alt="" loading="lazy">
+          <img class="brand-logo" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045147/Dropbox_logo_2017_1_wwrnmr.svg" alt="" loading="lazy">
+          <img class="brand-logo" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783045147/HubSpot_Logo_1_fcppqu.svg" alt="" loading="lazy">
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. PROGRAMAS (scroll horizontal fixado) ============ -->
+    <section class="programs" id="programas" data-sec="02 · Programas">
+      <div class="programs-head">
+        <span class="idx">Escolha o caminho certo pro seu&nbsp;momento</span>
+        <span class="idx-count" id="progCount">01 / 03</span>
+      </div>
+
+      <div class="prog-viewport">
+        <div class="prog-track" id="progTrack">
+
+          <article class="prog-panel">
+            <div class="prog-visual"><!-- SEM loading="lazy" nestas 3 imagens: elas vivem DENTRO da seção pinada
+                 (ScrollTrigger). Lazy aqui causava crash no refresh: o revert do pin
+                 colocava as imgs "no viewport", o load delas mudava o layout no meio do
+                 refresh e o re-wrap do pin-spacer estourava (insertBefore NotFoundError),
+                 destruindo os pins um a um. width/height reservam o espaço desde o parse. -->
+            <img src="assets/programas/prog-mba.webp" alt="Fernanda Face de terno, com selo de diploma reconhecido pelo MEC" width="1034" height="1168" /></div>
+            <div class="prog-body">
+              <h3 class="prog-title">Marketing Analytics<br />e Growth</h3>
+              <p class="prog-desc">
+                A formação mais completa do mercado. Diploma reconhecido e rede para a vida
+                toda. Analytics, growth, atribuição, dados e estratégia em 15 meses de imersão
+                com quem vive isso no dia a&nbsp;dia.
+              </p>
+              <ul class="prog-facts">
+                <li>15 meses · 360 horas</li>
+                <li>Diploma reconhecido pelo MEC</li>
+                <li>Certificado de extensão: Arizona State University</li>
+              </ul>
+              <a href="#contato" class="btn btn-terciario"><span>Quero conhecer o MBA</span></a>
+            </div>
+          </article>
+
+          <article class="prog-panel">
+            <div class="prog-visual"><img src="assets/programas/prog-aceleracao.webp" alt="Especialista da Market Masters em vídeo, diante de um painel de marca roxo" width="1034" height="1168" /></div>
+            <div class="prog-body">
+              <h3 class="prog-title">Programa de<br />Aceleração</h3>
+              <p class="prog-desc">
+                Para quem quer resultado agora e precisa de atenção próxima. Rigor analítico em
+                growth, dados e posicionamento, com tutorias em grupo semanais e checkpoints
+                individuais com&nbsp;especialistas.
+              </p>
+              <ul class="prog-facts">
+                <li>Contínuo · entrada a qualquer hora</li>
+                <li>Mentoria 1:1 com Fernanda</li>
+                <li>PDI: trilha individualizada</li>
+              </ul>
+              <a href="#contato" class="btn btn-terciario"><span>Quero conhecer a&nbsp;Aceleração</span></a>
+            </div>
+          </article>
+
+          <article class="prog-panel">
+            <div class="prog-visual"><img src="assets/programas/prog-consultoria.webp" alt="Laptop com videochamada de consultoria" width="1034" height="1168" /></div>
+            <div class="prog-body">
+              <h3 class="prog-title">Consultoria<br />Estratégica</h3>
+              <p class="prog-desc">
+                Para diretores e empresários que precisam de clareza, não de mais um curso.
+                Diagnóstico, estratégia e implementação para estruturar uma operação analítica
+                de verdade, com previsibilidade no&nbsp;marketing.
+              </p>
+              <ul class="prog-facts">
+                <li>Direto com Fernanda e especialistas</li>
+                <li>Roadmap de crescimento com dados</li>
+                <li>Execução acompanhada de perto</li>
+              </ul>
+              <a href="#contato" class="btn btn-terciario"><span>Quero conversar sobre&nbsp;consultoria</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="helper-band">
+        <p>Não sabe qual é o certo pra você? <strong>Um consultor te ajuda a decidir em 15&nbsp;minutos.</strong></p>
+        <a href="#contato" class="btn btn-secundario">Falar com um consultor</a>
+      </div>
+    </section>
+
+    <!-- ============ 3. PROFESSORES (fileira horizontal estática — carrossel virá no próximo passo) ============ -->
+    <section class="professors" id="professores" data-sec="03 · Professores">
+      <div class="professors-head">
+        <h2 class="professors-title"><span class="pt-plain">Aprenda com líderes de</span><span class="grad-title">grandes empresas<br>e referências</span></h2>
+        <p class="professors-subtitle">Os melhores profissionais (professores e tutores) para você ter uma formação com rigor analítico e excelência&nbsp;internacional.</p>
+      </div>
+
+      <!-- viewport com overflow-x é MEDIDA TEMPORÁRIA até o carrossel do próximo passo:
+           mantém a fileira dentro da seção sem gerar scroll horizontal na PÁGINA. -->
+      <div class="professors-viewport">
+        <div class="professors-track">
+
+          <article class="prof-card">
+            <img class="prof-photo" src="assets/professores/prof-fernanda.webp" alt="Fernanda Face" width="966" height="990" loading="lazy">
+            <div class="prof-info">
+              <div class="prof-info-text">
+                <h3 class="prof-name">Fernanda Face</h3>
+                <p class="prof-role">Former Head de Aquisição, Nubank, Brasil, México, Itaú,&nbsp;99</p>
+              </div>
+              <a class="prof-linkedin" href="https://www.linkedin.com/in/fernanda-face/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Fernanda Face">
+                <img src="assets/footer/ico-linkedin.svg" alt="" width="15" height="14" loading="lazy">
+              </a>
+            </div>
+          </article>
+
+          <article class="prof-card">
+            <img class="prof-photo" src="assets/professores/prof-kelly.webp" alt="Kelly Mizutani" width="682" height="558" loading="lazy">
+            <div class="prof-info">
+              <div class="prof-info-text">
+                <h3 class="prof-name">Kelly Mizutani</h3>
+                <p class="prof-role">Head de Marketing, Banco Neon, Itaú, 99. Mestre em Economia pelo&nbsp;Insper</p>
+              </div>
+              <a class="prof-linkedin" href="https://www.linkedin.com/in/kellymizutani/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Kelly Mizutani">
+                <img src="assets/footer/ico-linkedin.svg" alt="" width="15" height="14" loading="lazy">
+              </a>
+            </div>
+          </article>
+
+          <article class="prof-card">
+            <img class="prof-photo" src="assets/professores/prof-janaina.webp" alt="Janaina Truzzi" width="600" height="600" loading="lazy">
+            <div class="prof-info">
+              <div class="prof-info-text">
+                <h3 class="prof-name">Janaina Truzzi</h3>
+                <p class="prof-role">CMO as a Service e Consultora, IPT, Novo Nordisk, Associação Brasileira de&nbsp;Startups</p>
+              </div>
+              <a class="prof-linkedin" href="https://www.linkedin.com/in/janainatruzzi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Janaina Truzzi">
+                <img src="assets/footer/ico-linkedin.svg" alt="" width="15" height="14" loading="lazy">
+              </a>
+            </div>
+          </article>
+
+          <article class="prof-card">
+            <img class="prof-photo" src="assets/professores/prof-diego.webp" alt="Diego Rodrigues" width="600" height="600" loading="lazy" style="object-position:center 30%">
+            <div class="prof-info">
+              <div class="prof-info-text">
+                <h3 class="prof-name">Diego Rodrigues</h3>
+                <p class="prof-role">Diretor de Data Strategy for Amazon,&nbsp;AlmapBBDO</p>
+              </div>
+              <a class="prof-linkedin" href="https://www.linkedin.com/in/diegoaorodrigues/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Diego Rodrigues">
+                <img src="assets/footer/ico-linkedin.svg" alt="" width="15" height="14" loading="lazy">
+              </a>
+            </div>
+          </article>
+
+          <article class="prof-card">
+            <img class="prof-photo" src="assets/professores/prof-renan.webp" alt="Renan Vieira" width="600" height="600" loading="lazy">
+            <div class="prof-info">
+              <div class="prof-info-text">
+                <h3 class="prof-name">Renan Vieira</h3>
+                <p class="prof-role">Group Product Manager de IA, Serena Energia, ex-Amazon, Loft e MIT&nbsp;Fellow</p>
+              </div>
+              <a class="prof-linkedin" href="https://www.linkedin.com/in/vieira-vieira/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Renan Vieira">
+                <img src="assets/footer/ico-linkedin.svg" alt="" width="15" height="14" loading="lazy">
+              </a>
+            </div>
+          </article>
+
+          <article class="prof-card">
+            <img class="prof-photo" src="assets/professores/prof-giovani.webp" alt="Giovani Rechia" width="600" height="600" loading="lazy">
+            <div class="prof-info">
+              <div class="prof-info-text">
+                <h3 class="prof-name">Giovani Rechia</h3>
+                <p class="prof-role">Former Superintendente de Crédito Itaú e Senior Manager de Business Analytics,&nbsp;Nubank</p>
+              </div>
+              <a class="prof-linkedin" href="https://www.linkedin.com/in/giovani-rechia/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Giovani Rechia">
+                <img src="assets/footer/ico-linkedin.svg" alt="" width="15" height="14" loading="lazy">
+              </a>
+            </div>
+          </article>
+
+          <article class="prof-card">
+            <img class="prof-photo" src="assets/professores/prof-taciana.webp" alt="Taciana Serafim" width="800" height="532" loading="lazy" style="object-position:60% center">
+            <div class="prof-info">
+              <div class="prof-info-text">
+                <h3 class="prof-name">Taciana Serafim</h3>
+                <p class="prof-role">Diretora de Marketing da Looptimize e Presidente e fundadora do maior grupo de CRO do&nbsp;Brasil</p>
+              </div>
+              <a class="prof-linkedin" href="https://www.linkedin.com/in/tacianaserafim/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Taciana Serafim">
+                <img src="assets/footer/ico-linkedin.svg" alt="" width="15" height="14" loading="lazy">
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Dots de paginação: SÓ no mobile (via CSS). Populados e sincronizados pelo
+           JS (script.js, bloco Professores) — 1 dot por card, o ativo acompanha o
+           swipe em tempo real; tocar num dot desliza até o card. -->
+      <div class="professors-dots" role="tablist" aria-label="Navegação dos professores"></div>
+    </section>
+
+    <!-- ============ 3. COMUNIDADE / ECOSSISTEMA ============ -->
+    <section class="community" id="comunidade" data-sec="03 · Comunidade">
+      <div class="comm-top">
+        <div class="comm-head">
+          <h2 class="comm-title">
+            <span class="line"><span>Aqui você</span></span>
+            <span class="line"><span>não estuda.</span></span>
+            <span class="line"><span>Você entra em</span></span>
+            <span class="line"><span>um ecossistema.</span></span>
+          </h2>
+        </div>
+        <div class="comm-intro">
+          <p class="comm-lead" data-reveal>
+            A diferença entre a Market Masters e qualquer outro curso de marketing é simples:
+            os seus colegas de turma são os profissionais que você vai querer no seu network
+            daqui a dez&nbsp;anos.
+          </p>
+          <p data-reveal>
+            Coordenadores, gerentes e heads de marketing das maiores empresas do Brasil,
+            todos no mesmo ambiente, trabalhando nos mesmos problemas que&nbsp;você.
+          </p>
+        </div>
+      </div>
+
+      <div class="comm-gallery">
+        <div class="ph-photo bento-col1"><img src="assets/comunidade/comm-workshop.webp" alt="Fernanda Face gravando no estúdio de podcast" loading="lazy" /></div>
+        <div class="bento-col">
+          <div class="ph-photo bento-top"><img src="assets/comunidade/comm-aula.webp" alt="Aula ao vivo com resultados de campanha" loading="lazy" /></div>
+          <div class="ph-photo bento-bottom"><img src="assets/comunidade/comm-evento-sp.webp" alt="Comunidade Market Masters reunida em evento presencial em São Paulo" loading="lazy" /></div>
+        </div>
+        <div class="bento-col">
+          <div class="ph-photo bento-top"><img src="assets/comunidade/comm-evento.webp" alt="Evento presencial Market Masters, palco com apresentador" loading="lazy" /></div>
+          <div class="g-chip bento-bottom"><strong>+4</strong><span>grupos ativos na comunidade, com troca todo&nbsp;dia</span></div>
+        </div>
+      </div>
+
+      <div class="pillars">
+        <div class="pillar">
+          <!-- Ícone do Figma (node 394:61, Remix Icon flashlight-line), extraído como
+               SVG e servido localmente em assets/comunidade/icons/ — substitui o
+               esquema de estrelas progressivo. -->
+          <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="">
+            <path d="M13 9H21L11 24V15H4L13 0V9ZM11 11V7.22L7.532 13H13V17.394L17.263 11H11Z" fill="url(#pillar1_grad)"/>
+            <defs>
+              <linearGradient id="pillar1_grad" x1="18.3439" y1="77.3655" x2="-18.7692" y2="68.8924" gradientUnits="userSpaceOnUse"><stop stop-color="#F3F1FB"/><stop offset="0.509606" stop-color="#862EF2"/><stop offset="1" stop-color="#3133B9"/></linearGradient>
+            </defs>
+          </svg>
+          <h3>Aprenda com quem está no mercado</h3>
+          <p>Nenhum professor que só pesquisa. Todo o corpo docente carrega uma cicatriz de projeto&nbsp;real.</p>
+        </div>
+        <div class="pillar">
+          <!-- Ícone do Figma (node 394:94, Remix Icon compass-line), extraído como
+               SVG e servido localmente em assets/comunidade/icons/. -->
+          <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="">
+            <path d="M12 22C6.477 22 2 17.523 2 12C2 6.477 6.477 2 12 2C17.523 2 22 6.477 22 12C22 17.523 17.523 22 12 22ZM12 20C14.1217 20 16.1566 19.1571 17.6569 17.6569C19.1571 16.1566 20 14.1217 20 12C20 9.87827 19.1571 7.84344 17.6569 6.34315C16.1566 4.84285 14.1217 4 12 4C9.87827 4 7.84344 4.84285 6.34315 6.34315C4.84285 7.84344 4 9.87827 4 12C4 14.1217 4.84285 16.1566 6.34315 17.6569C7.84344 19.1571 9.87827 20 12 20ZM15.5 8.5L13.5 13.5L8.5 15.5L10.5 10.5L15.5 8.5Z" fill="url(#pillar2_grad)"/>
+            <defs>
+              <linearGradient id="pillar2_grad" x1="18.8752" y1="66.4713" x2="-22.7399" y2="53.0582" gradientUnits="userSpaceOnUse"><stop stop-color="#F3F1FB"/><stop offset="0.509606" stop-color="#862EF2"/><stop offset="1" stop-color="#3133B9"/></linearGradient>
+            </defs>
+          </svg>
+          <h3>Aplique no dia seguinte</h3>
+          <p>Cada módulo foi desenhado para ter saída prática no seu trabalho atual, não&nbsp;hipotética.</p>
+        </div>
+        <div class="pillar">
+          <!-- Ícone do Figma (node 394:108, Remix Icon rocket-line), extraído como
+               SVG e servido localmente em assets/comunidade/icons/. -->
+          <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="">
+            <path d="M4.99983 13C4.99983 7.91199 7.90283 3.56399 11.9998 1.81799C16.0968 3.56399 18.9998 7.91199 18.9998 13C18.9998 13.823 18.9238 14.626 18.7798 15.403L20.7198 17.235C20.8 17.3109 20.8528 17.4112 20.87 17.5203C20.8872 17.6294 20.8678 17.7411 20.8148 17.838L18.3198 22.413C18.2826 22.4813 18.23 22.54 18.1661 22.5844C18.1022 22.6288 18.0289 22.6576 17.9519 22.6687C17.8749 22.6798 17.7964 22.6727 17.7226 22.6481C17.6488 22.6235 17.5818 22.5821 17.5268 22.527L15.2928 20.293C15.1053 20.1054 14.851 20 14.5858 20H9.41383C9.14863 20 8.89432 20.1054 8.70683 20.293L6.47283 22.527C6.41788 22.5821 6.35085 22.6235 6.27706 22.6481C6.20327 22.6727 6.12475 22.6798 6.04776 22.6687C5.97077 22.6576 5.89742 22.6288 5.83355 22.5844C5.76967 22.54 5.71704 22.4813 5.67983 22.413L3.18483 17.838C3.13185 17.7411 3.11244 17.6294 3.12963 17.5203C3.14681 17.4112 3.19963 17.3109 3.27983 17.235L5.21983 15.403C5.07683 14.626 4.99983 13.823 4.99983 13ZM6.47583 19.696L7.29283 18.879C7.85531 18.3163 8.61824 18.0002 9.41383 18H14.5858C15.3814 18.0002 16.1444 18.3163 16.7068 18.879L17.5238 19.696L18.5058 17.896L17.4058 16.856C17.1627 16.6264 16.9811 16.3395 16.8775 16.0215C16.7739 15.7036 16.7516 15.3647 16.8128 15.036C16.9368 14.372 16.9998 13.691 16.9998 13C16.9998 9.12999 15.0048 5.69999 11.9998 4.03999C8.99483 5.69999 6.99983 9.12999 6.99983 13C6.99983 13.691 7.06283 14.372 7.18683 15.037C7.24802 15.3657 7.2258 15.7046 7.1222 16.0225C7.01861 16.3405 6.83694 16.6274 6.59383 16.857L5.49383 17.896L6.47583 19.696ZM11.9998 13C11.4694 13 10.9607 12.7893 10.5856 12.4142C10.2105 12.0391 9.99983 11.5304 9.99983 11C9.99983 10.4696 10.2105 9.96085 10.5856 9.58578C10.9607 9.21071 11.4694 8.99999 11.9998 8.99999C12.5303 8.99999 13.039 9.21071 13.414 9.58578C13.7891 9.96085 13.9998 10.4696 13.9998 11C13.9998 11.5304 13.7891 12.0391 13.414 12.4142C13.039 12.7893 12.5303 13 11.9998 13Z" fill="url(#pillar3_grad)"/>
+            <defs>
+              <linearGradient id="pillar3_grad" x1="18.1025" y1="69.048" x2="-19.8193" y2="58.644" gradientUnits="userSpaceOnUse"><stop stop-color="#F3F1FB"/><stop offset="0.509606" stop-color="#862EF2"/><stop offset="1" stop-color="#3133B9"/></linearGradient>
+            </defs>
+          </svg>
+          <h3>Construa rede de verdade</h3>
+          <p>Você não vai terminar o programa sozinho. Vai terminar com as pessoas certas ao&nbsp;lado.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. IN-COMPANY (vídeo expande em full-bleed no pin) ============ -->
+    <section class="incompany invert" id="in-company" data-sec="04 · In-Company">
+      <div class="inco-inner">
+        <div class="inco-left">
+          <p class="inco-body">
+            Treinamentos customizados para times de marketing que precisam evoluir em analytics,
+            growth e dados sem sair do contexto do negócio. A metodologia é a mesma dos nossos
+            programas, adaptada à sua realidade, presencial ou&nbsp;remoto.
+          </p>
+        </div>
+        <div class="inco-right">
+          <h2 class="inco-title">
+            <span class="line"><span>Leve o ecossistema</span></span>
+            <span class="line"><span>para dentro da</span></span>
+            <span class="line"><span>sua empresa.</span></span>
+          </h2>
+          <a href="#contato" class="btn btn-oncc1"><span>Solicitar uma proposta</span></a>
+        </div>
+      </div>
+
+      <!-- vídeo é filho direto da seção e SEMPRE position:absolute (nunca troca de
+           position durante o scroll). Estado pequeno vem do CSS (visível no load);
+           um único tween GSAP anima top/left/width/height/border-radius até full-bleed. -->
+      <div class="inco-video">
+        <!-- Background de vídeo puro (Bunny Stream): autoplay+loop+mute, sem
+             controles, começando em 2:15 (t=135). URL de embed do Bunny
+             (iframe.mediadelivery.net/embed) — é a que aceita esses parâmetros. -->
+        <iframe class="inco-iframe"
+                src="https://iframe.mediadelivery.net/embed/657426/abe3eeb2-0c60-4747-b518-bdbeebf6bb47?autoplay=true&loop=true&muted=true&preload=true&controls=false&t=135"
+                loading="lazy" title="Vídeo In-Company Market Masters"
+                tabindex="-1" aria-hidden="true"
+                allow="autoplay; encrypted-media; accelerometer; gyroscope;"></iframe>
+        <div class="inco-scrim"></div>
+        <p class="inco-overlay">Empresas de médio e grande porte. Turmas a partir de 8&nbsp;pessoas.</p>
+      </div>
+    </section>
+
+    <!-- ============ 5. DEPOIMENTOS ============ -->
+    <section class="feedback-section" id="depoimentos" data-sec="05 · Depoimentos">
+      <div class="feedback-header">
+        <h2 class="feedback-title">Quem já passou <br class="br-desktop"><span class="fb-grad">pelo ecossistema.</span></h2>
+        <p class="feedback-subtitle">Líderes de marketing e dados que passaram pelo&nbsp;ecossistema.</p>
+      </div>
+
+      <div class="feedback-rows">
+        <div class="feedback-row">
+          <blockquote class="quote">
+            <p>"Entrei no Market Masters já com bagagem, mas foi lá que a coisa encaixou de verdade. A mentoria não me prometeu cargo nem fórmula — me deu clareza, repertório e segurança pra pensar e executar com mais profundidade. <em class="quote-hl">E isso vale mais que qualquer hack.</em>"</p>
+            <footer>
+              <img class="quote-avatar" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783957203/image_1958_1x_k0q5vn.webp" alt="Priscila Moreira" width="46" height="46" loading="lazy">
+              <cite><strong>Priscila Moreira</strong>Digital Marketing | CX | Community | Growth | Marketing Analyst</cite>
+            </footer>
+          </blockquote>
+        </div>
+        <div class="feedback-row">
+          <blockquote class="quote">
+            <p>"Depois de anos rodando comunidades, me amarrei na visão da Fernanda. <em class="quote-hl">Estou na Velik hoje por um match que rolou a partir do Market Masters.</em> A Fer tem uma atenção única com cada pessoa, e as trocas são genuínas."</p>
+            <footer>
+              <img class="quote-avatar" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783957203/image_1957_1x_rf4u8m.webp" alt="João Victor Prado" width="46" height="46" loading="lazy">
+              <cite><strong>João Victor Prado</strong>Head of Growth · Velik</cite>
+            </footer>
+          </blockquote>
+        </div>
+        <div class="feedback-row">
+          <blockquote class="quote">
+            <p>"O conteúdo conduzido pela Fernanda é direto à realidade, sem rodeios. Além da profundidade técnica em dados, cuida de soft skills e carreira. <em class="quote-hl">Entrega muito mais que conteúdo: clareza, direção e confiança</em> pra evoluir orientado por dados."</p>
+            <footer>
+              <img class="quote-avatar" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783957203/image_1955_1x_vzdof0.webp" alt="Ícaro Rocha" width="46" height="46" loading="lazy">
+              <cite><strong>Ícaro Rocha</strong>Supervisor de Web Analytics · GRAN</cite>
+            </footer>
+          </blockquote>
+        </div>
+        <div class="feedback-row">
+          <blockquote class="quote">
+            <p>"O mercado é cheio de fórmulas prontas que não se aplicam a grandes empresas. No Market Masters achei o oposto: <em class="quote-hl">um misto de profundidade absurda com o pragmatismo que só a vivência traz.</em> A técnica conectada ao caos real."</p>
+            <footer>
+              <img class="quote-avatar" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783957203/image_1956_1x_nwambm.webp" alt="Artur Nóbrega" width="46" height="46" loading="lazy">
+              <cite><strong>Artur Nóbrega</strong>Head of Marketing | Growth | Performance</cite>
+            </footer>
+          </blockquote>
+        </div>
+        <div class="feedback-row">
+          <blockquote class="quote">
+            <p>"Minha busca por conhecimento subiu degraus quando conheci a Fernanda e o Market Masters. Um ciclo contínuo e riquíssimo: growth model, Marketing Mix Modelling, GeoLift. <em class="quote-hl">Temas que mudam o jogo da estratégia à execução.</em>"</p>
+            <footer>
+              <img class="quote-avatar" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783957203/image_1954_1x_eydzyc.webp" alt="Dariane Harteskoff" width="46" height="46" loading="lazy">
+              <cite><strong>Dariane Harteskoff</strong>Especialista em Growth | Marketing B2B</cite>
+            </footer>
+          </blockquote>
+        </div>
+        <div class="feedback-row">
+          <blockquote class="quote">
+            <p>"Busquei fontes pra estudar Growth com profundidade e encontrei o Market Masters. <em class="quote-hl">O que mais gostei foi a comunidade: contato diário com líderes de altíssimo nível,</em> com problemas e soluções reais. O ambiente certo te puxa pra cima."</p>
+            <footer>
+              <cite><strong>Caio Amaral</strong>Head of Marketing · Surreal Park</cite>
+            </footer>
+          </blockquote>
+        </div>
+        <div class="feedback-row">
+          <blockquote class="quote">
+            <p>"Foi a melhor formação de marketing que já fiz, um programa único no Brasil. <em class="quote-hl">Os nomes famosos só vão até a página 2 — aqui achei a formação aprofundada, data driven,</em> sem conversa mole que eu buscava há tempos."</p>
+            <footer>
+              <img class="quote-avatar" src="https://res.cloudinary.com/docxh2ze7/image/upload/v1783957203/image_1953_1x_aqgraa.webp" alt="João Neves" width="46" height="46" loading="lazy">
+              <cite><strong>João Neves</strong>Paid Media | PPC | Performance Marketing</cite>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. FORMULÁRIO / CONTATO ============ -->
+    <section class="contact" id="contato" data-sec="06 · Formulário">
+      <!-- Container "afundado": margem de 24px pra borda da seção, radius 32,
+           overflow hidden. Vídeo de fundo cobre o container inteiro atrás do
+           conteúdo (P&B + baixa opacidade), com scrim por cima pra contraste. -->
+      <div class="contact-panel">
+        <div class="contact-videowrap" aria-hidden="true">
+          <iframe class="contact-video"
+                  src="https://iframe.mediadelivery.net/embed/657426/8aecbd81-2ab2-450f-9bb0-94ebc822fb10?autoplay=true&loop=true&muted=true&preload=true&controls=false&t=1740"
+                  loading="lazy" title="" tabindex="-1"
+                  allow="autoplay; encrypted-media; accelerometer; gyroscope;"></iframe>
+        </div>
+        <div class="contact-scrim" aria-hidden="true"></div>
+      <div class="contact-inner">
+        <div class="contact-lead">
+          <h2 class="contact-title">
+            <span class="line"><span>Pronto para</span></span>
+            <span class="line"><span>entrar no</span></span>
+            <span class="line"><span class="fb-grad">ecossistema?</span></span>
+          </h2>
+          <p class="contact-sub" data-reveal>
+            Preencha ao lado. Um consultor vai entrar em contato para entender seu momento e
+            indicar o melhor&nbsp;caminho.
+          </p>
+        </div>
+
+        <form class="lead-form" id="leadForm">
+          <div class="field"><label for="nome">Nome completo</label><input id="nome" name="nome" type="text" placeholder="Seu nome" required /></div>
+          <div class="field"><label for="email">E-mail profissional</label><input id="email" name="email" type="email" placeholder="voce@empresa.com" required /></div>
+          <div class="field"><label for="wpp">WhatsApp</label><input id="wpp" name="whatsapp" type="tel" placeholder="(00) 00000-0000" required /></div>
+          <div class="field"><label for="cargo">Cargo atual</label><input id="cargo" name="cargo" type="text" placeholder="Seu cargo" required /></div>
+          <div class="field field-full">
+            <label for="busca">O que você está buscando?</label>
+            <select id="busca" name="busca" required>
+              <option value="" disabled selected>Selecione uma opção</option>
+              <option>Quero conhecer o MBA</option>
+              <option>Quero conhecer o Programa de Aceleração</option>
+              <option>Não sei qual programa é o certo pra mim</option>
+              <option>Quero treinamento in-company para minha empresa</option>
+              <option>Quero adquirir mais de um programa</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-solid btn-block"><span>Quero saber a melhor solução para&nbsp;mim</span></button>
+          <p class="lead-status" id="leadStatus" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+      </div><!-- /.contact-panel -->
+    </section>
+
+  </main>
+
+  <!-- ============ RODAPÉ (Figma 341:18) ============
+       Fundo #212024 com glow cromático (blend lighten) atrás de tudo.
+       Bloco de info: marca (logo gradiente + tagline + ícones sociais em box
+       de vidro) à esquerda; Navegação e Contato (+CTA) à direita.
+       Barra inferior: divisor, copyright e links legais.
+       E-mail, WhatsApp e links legais/sociais são placeholder. -->
+  <footer class="site-footer" data-sec="Rodapé">
+    <img class="footer-glow" src="assets/footer/glow-onda-2.webp" alt="" aria-hidden="true" loading="lazy">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/footer/logo-gradiente.svg" alt="Market Masters" width="168" height="51" loading="lazy">
+        <p class="footer-tagline">O ecossistema de educação e consultoria em Marketing Analytics e&nbsp;Growth.</p>
+        <ul class="footer-social">
+          <li><a href="https://www.instagram.com/fernandaface/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="assets/footer/ico-instagram.svg" alt="" width="19" height="19" loading="lazy"></a></li>
+          <li><a href="https://br.linkedin.com/in/fernanda-face/pt" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="assets/footer/ico-linkedin.svg" alt="" width="15" height="14" loading="lazy"></a></li>
+          <li><a href="https://www.youtube.com/@fernandaface" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img src="assets/footer/ico-youtube.svg" alt="" width="21" height="21" loading="lazy"></a></li>
+        </ul>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-group">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#programas">Programas</a></li>
+            <li><a href="#in-company">In-Company</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="mailto:fer@fernandaface.com.br">fer@fernandaface.com.br</a></li>
+            <li><a href="tel:+5511935031572">+55 (11) 93503-1572</a></li>
+          </ul>
+          <a href="#contato" class="btn btn-solid footer-cta"><span>Conhecer os programas</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Fernanda Face. Todos os direitos reservados.</p>
+      <ul class="footer-legal">
+        <li><a href="#">Termos de uso</a></li>
+        <li><a href="#">Política de privacidade</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
