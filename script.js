@@ -492,6 +492,19 @@
       return out;
     }
 
+    /* Conversão no GA4 (gtag no HTML) e evento no dataLayer para gatilhos do GTM.
+       Só valores fixos do formulário: nunca nome, e-mail ou WhatsApp.
+       Atenção: se um dia o GA4 entrar também no GTM, não criar tag GA4 nesse
+       evento, senão o lead conta em dobro. */
+    function trackLead(interest) {
+      var params = { form_id: "leadForm", lead_interest: interest };
+      try {
+        if (typeof window.gtag === "function") window.gtag("event", "generate_lead", params);
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: "lead_form_submit", form_id: params.form_id, lead_interest: interest });
+      } catch (_) {}
+    }
+
     function setStatus(msg, kind) {
       if (!statusEl) return;
       statusEl.textContent = msg || "";
@@ -530,6 +543,7 @@
         btn.disabled = false;
         sending = false;
         if (ok) {
+          trackLead(data.busca);
           form.reset();
           setStatus("Recebemos seus dados! Um consultor entra em contato em breve.", "ok");
         } else {

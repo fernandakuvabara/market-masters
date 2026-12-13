@@ -116,13 +116,7 @@ body {
 }
 a { color: inherit; text-decoration: none; }
 
-/* -------- faixa de fase + barra de progresso -------- */
-.wf-ribbon {
-  position: relative; z-index: 40;
-  background: #000; color: #cfcfd2;
-  font-size: .72rem; letter-spacing: .03em; text-align: center;
-  padding: 7px 14px; border-bottom: 1px solid var(--line);
-}
+/* -------- barra de progresso -------- */
 .progress {
   position: fixed; top: 0; left: 0; height: 2px; width: 0%;
   background: var(--ink); z-index: 60;
@@ -682,7 +676,6 @@ a { color: inherit; text-decoration: none; }
   background: url("assets/logo-market-masters.svg") no-repeat left center / contain;
   font-size: 0; color: transparent;
 }
-.nav-logo .ph-mark { display: none; }
 .nav-links a { color: var(--mm-cc3); }          /* Cinza Claro 3 padrão */
 .nav-links a:hover { color: var(--mm-cc1); }     /* Cinza Claro 1 no hover */
 .nav-burger span { background: var(--mm-cc1); }
@@ -1121,7 +1114,6 @@ a { color: inherit; text-decoration: none; }
 
 /* De-wireframe (é o site final, não mais wireframe): remove a faixa de fase
    do topo e as etiquetas de debug de seção ([data-sec]) do site inteiro. */
-.wf-ribbon { display: none; }
 [data-sec]::before { display: none; }
 
 /* ============================================================
