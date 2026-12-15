@@ -106,16 +106,17 @@
 
     <!-- ============ 1. HERO ============ -->
     <section class="hero" id="hero" data-sec="01 · Hero">
-      <!-- Vídeo de fundo: MESMO vídeo do Contato (Library 657426 / Video 8aecbd81),
-           mesma técnica (cover via container-query units, P&B, baixa opacidade, scrim
-           por cima). Única diferença pro Contato: começa em 15:00 (t=900). Substitui o
+      <!-- Vídeo de fundo: trecho de ~19 s do mesmo vídeo do Contato (Bunny, Library
+           657426 / Video 8aecbd81, a partir de 15:00), hospedado no site em 360p P&B
+           (~300 KB, em vez de streaming 1080p). Mesma técnica (cover via
+           container-query units, P&B, baixa opacidade, scrim por cima). Substitui o
            antigo glow roxo (.hero::after, removido). Fica ATRÁS de todo o conteúdo e do
            3D (z-index 0 + primeiro no DOM). -->
       <div class="hero-videowrap" aria-hidden="true">
-        <iframe class="hero-video"
-                src="https://iframe.mediadelivery.net/embed/657426/8aecbd81-2ab2-450f-9bb0-94ebc822fb10?autoplay=true&loop=true&muted=true&preload=true&controls=false&t=900"
-                loading="lazy" title="" tabindex="-1"
-                allow="autoplay; encrypted-media; accelerometer; gyroscope;"></iframe>
+        <video class="hero-video bg-video" muted loop playsinline preload="none"
+               poster="assets/video/hero-poster.webp" tabindex="-1">
+          <source src="assets/video/hero.mp4" type="video/mp4" />
+        </video>
       </div>
       <div class="hero-scrim" aria-hidden="true"></div>
       <div class="hero-left">
@@ -461,14 +462,14 @@
            position durante o scroll). Estado pequeno vem do CSS (visível no load);
            um único tween GSAP anima top/left/width/height/border-radius até full-bleed. -->
       <div class="inco-video">
-        <!-- Background de vídeo puro (Bunny Stream): autoplay+loop+mute, sem
-             controles, começando em 2:15 (t=135). URL de embed do Bunny
-             (iframe.mediadelivery.net/embed) — é a que aceita esses parâmetros. -->
-        <iframe class="inco-iframe"
-                src="https://iframe.mediadelivery.net/embed/657426/abe3eeb2-0c60-4747-b518-bdbeebf6bb47?autoplay=true&loop=true&muted=true&preload=true&controls=false&t=135"
-                loading="lazy" title="Vídeo In-Company Market Masters"
-                tabindex="-1" aria-hidden="true"
-                allow="autoplay; encrypted-media; accelerometer; gyroscope;"></iframe>
+        <!-- Background de vídeo: trecho de 15 s do vídeo In-Company do Bunny
+             (a partir de 2:15), hospedado no site em 720p. Toca só quando está
+             na tela (script.js, "vídeos de fundo"). Mantém a classe .inco-iframe
+             porque o CSS do pin/cover depende dela. -->
+        <video class="inco-iframe bg-video" muted loop playsinline preload="none"
+               poster="assets/video/inco-poster.webp" tabindex="-1" aria-hidden="true">
+          <source src="assets/video/inco.mp4" type="video/mp4" />
+        </video>
         <div class="inco-scrim"></div>
         <p class="inco-overlay">Empresas de médio e grande porte. Turmas a partir de 8&nbsp;pessoas.</p>
       </div>
@@ -554,10 +555,10 @@
            conteúdo (P&B + baixa opacidade), com scrim por cima pra contraste. -->
       <div class="contact-panel">
         <div class="contact-videowrap" aria-hidden="true">
-          <iframe class="contact-video"
-                  src="https://iframe.mediadelivery.net/embed/657426/8aecbd81-2ab2-450f-9bb0-94ebc822fb10?autoplay=true&loop=true&muted=true&preload=true&controls=false&t=1740"
-                  loading="lazy" title="" tabindex="-1"
-                  allow="autoplay; encrypted-media; accelerometer; gyroscope;"></iframe>
+          <video class="contact-video bg-video" muted loop playsinline preload="none"
+                 poster="assets/video/contact-poster.webp" tabindex="-1">
+            <source src="assets/video/contact.mp4" type="video/mp4" />
+          </video>
         </div>
         <div class="contact-scrim" aria-hidden="true"></div>
       <div class="contact-inner">

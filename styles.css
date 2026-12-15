@@ -879,6 +879,10 @@ a { color: inherit; text-decoration: none; }
    16:9. pointer-events:none = zero interação (é cenário, não player).
    NÃO mexe na animação GSAP — o container continua sendo o elemento animado. */
 .inco-video { container-type: size; }
+/* Os três fundos (hero, in-company, contato) são <video> hospedados no site.
+   As caixas já seguem a proporção 16:9 do vídeo; o object-fit só garante o
+   cover se a proporção mudar. */
+.bg-video { object-fit: cover; display: block; }
 .inco-iframe {
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
   width: max(100cqw, calc(100cqh * 16 / 9));

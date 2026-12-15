@@ -549,3 +549,48 @@
      cursor deslocava os botões da posição). Hover agora é 100% visual, via
      CSS (:hover de cor/borda/gradiente), sem movimento. */
 })();
+
+/* -------- vídeos de fundo (hero, in-company, contato) --------
+   Fica fora do bloco principal de propósito: lá existe um `return` quando o
+   GSAP não carrega, e os vídeos precisam funcionar mesmo assim.
+   - preload="none" no HTML: nada é baixado até o vídeo entrar na tela.
+   - Só começa depois do `load`, para não disputar banda com o primeiro paint.
+   - Pausa quando sai da tela; volta a tocar quando entra.
+   - Com "reduzir movimento" ou economia de dados ativos, fica só o pôster.
+   - O pin do GSAP re-parenta a seção In-Company, e o navegador pausa um
+     <video> removido do DOM. O handler de `pause` retoma se ele ainda estiver
+     na tela. */
+(function () {
+  var videos = Array.prototype.slice.call(document.querySelectorAll("video.bg-video"));
+  if (!videos.length) return;
+
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var saveData = !!(navigator.connection && navigator.connection.saveData);
+  if (reduceMotion || saveData || !("IntersectionObserver" in window)) return;
+
+  function tryPlay(video) {
+    var playing = video.play();
+    if (playing && typeof playing.catch === "function") playing.catch(function () {});
+  }
+
+  function start() {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var video = entry.target;
+        video.__inView = entry.isIntersecting;
+        if (entry.isIntersecting) tryPlay(video);
+        else video.pause();
+      });
+    }, { rootMargin: "200px 0px" });
+
+    videos.forEach(function (video) {
+      video.addEventListener("pause", function () {
+        if (video.__inView && !document.hidden) requestAnimationFrame(function () { tryPlay(video); });
+      });
+      observer.observe(video);
+    });
+  }
+
+  if (document.readyState === "complete") start();
+  else window.addEventListener("load", start, { once: true });
+})();
