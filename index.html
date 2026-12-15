@@ -40,19 +40,72 @@
         "@type": "EducationalOrganization",
         "@id": "https://www.marketmasters.com.br/#organization",
         "name": "Market Masters",
+        "alternateName": "MarketMasters",
         "url": "https://www.marketmasters.com.br/",
         "logo": "https://www.marketmasters.com.br/assets/logo-market-masters.svg",
-        "description": "Ecossistema de educação e consultoria em Marketing Analytics e Growth.",
+        "description": "Ecossistema de educação e consultoria em Marketing Analytics e Growth. Realizadora do MBA em Marketing Analytics e Growth em parceria com a Faculdade Sirius.",
         "email": "fer@fernandaface.com.br",
-        "founder": {
-          "@type": "Person",
-          "name": "Fernanda Face",
-          "sameAs": [
-            "https://www.linkedin.com/in/fernanda-face/",
-            "https://www.instagram.com/fernandaface/",
-            "https://www.youtube.com/@fernandaface"
+        "telephone": "+55 11 93503-1572",
+        "knowsAbout": ["Marketing Analytics", "Growth Marketing", "Atribuição de marketing", "Dados de marketing", "Estratégia de marketing"],
+        "sameAs": [
+          "https://www.linkedin.com/company/marketmasters",
+          "https://www.instagram.com/marketmasters"
+        ],
+        "founder": { "@id": "https://www.marketmasters.com.br/#fernanda-face" },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Programas Market Masters",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "EducationalOccupationalProgram",
+                "@id": "https://mba.marketmasters.com.br/#programa",
+                "name": "MBA em Marketing Analytics e Growth",
+                "url": "https://mba.marketmasters.com.br/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Programa de Aceleração",
+                "description": "Programa contínuo, com entrada a qualquer hora, para quem quer resultado agora: tutorias em grupo semanais, checkpoints individuais com especialistas, mentoria 1:1 com Fernanda Face e trilha individualizada (PDI) em growth, dados e posicionamento.",
+                "provider": { "@id": "https://www.marketmasters.com.br/#organization" }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Consultoria Estratégica",
+                "description": "Diagnóstico, estratégia e implementação para diretores e empresários estruturarem uma operação analítica de marketing, com roadmap de crescimento com dados e execução acompanhada.",
+                "provider": { "@id": "https://www.marketmasters.com.br/#organization" }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Treinamento In-Company",
+                "description": "Treinamentos customizados em analytics, growth e dados para times de marketing de empresas de médio e grande porte, presencial ou remoto, com turmas a partir de 8 pessoas.",
+                "provider": { "@id": "https://www.marketmasters.com.br/#organization" }
+              }
+            }
           ]
         }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.marketmasters.com.br/#fernanda-face",
+        "name": "Fernanda Face",
+        "description": "Fundadora da Market Masters. Former Head de Aquisição, Nubank, Brasil, México, Itaú, 99.",
+        "image": "https://www.marketmasters.com.br/assets/professores/prof-fernanda.webp",
+        "sameAs": [
+          "https://www.linkedin.com/in/fernanda-face/",
+          "https://www.instagram.com/fernandaface/",
+          "https://www.youtube.com/@fernandaface"
+        ]
       },
       {
         "@type": "WebSite",
