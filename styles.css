@@ -341,7 +341,9 @@ a { color: inherit; text-decoration: none; }
    sem compressão nem colisão. Sem max-width/wrap, que só existiam pra forçar
    a quebra em 2 linhas. */
 .programs-head .idx { font-weight: 600; font-size: clamp(1rem,2vw,1.4rem); letter-spacing: -.01em; white-space: nowrap; }
-.programs-head .idx-count { font-size: .82rem; color: var(--faint); font-variant-numeric: tabular-nums; }
+/* Contador com cor própria: o --faint (#58585a) dava 2,5:1 sobre o fundo
+   #161619. #838386 é o cinza mais próximo com folga acima de 4,5:1 (WCAG AA). */
+.programs-head .idx-count { font-size: .82rem; color: #838386; font-variant-numeric: tabular-nums; }
 
 .prog-viewport { overflow: hidden; }
 /* gap entre cards + gutter (var(--pad)) nas duas pontas do track. O deslocamento
@@ -1062,11 +1064,11 @@ a { color: inherit; text-decoration: none; }
 /* grupos Navegação / Contato */
 .footer-nav { display: flex; gap: clamp(60px, 10vw, 150px); }
 .footer-group { display: flex; flex-direction: column; align-items: flex-start; }
-.footer-group h4 {
+.footer-group h2 {
   display: flex; align-items: center; gap: 8px; margin-bottom: 32px;
   font-weight: 700; font-size: 16px; color: #F4F5F7;
 }
-.footer-group h4::before {
+.footer-group h2::before {
   content: ""; width: 5px; height: 5px; flex: none;
   border-radius: 1px; background: var(--mm-roxo);
 }

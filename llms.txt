@@ -1,0 +1,28 @@
+# Market Masters
+
+> Ecossistema de educação e consultoria em Marketing Analytics e Growth para profissionais de marketing e dados. Fundado por Fernanda Face, é o realizador do MBA em Marketing Analytics e Growth, oferecido em parceria com a Faculdade Sirius e reconhecido pelo MEC.
+
+A Market Masters reúne programas de formação, mentoria e consultoria em analytics, growth, atribuição, dados e estratégia de marketing. O corpo docente é formado por executivos que atuam no mercado, e os alunos fazem parte de uma comunidade de coordenadores, gerentes e heads de marketing de grandes empresas brasileiras.
+
+## Programas
+
+- [MBA em Marketing Analytics e Growth](https://mba.marketmasters.com.br/): pós-graduação lato sensu 100% online, com 360 horas em 15 meses e entradas mensais. Diploma reconhecido pelo MEC (Faculdade Sirius) e certificado de extensão da Arizona State University. Cobre analytics, growth, atribuição, experimentação, modelagem de mix de mídia e decisão baseada em dados.
+- [Programa de Aceleração](https://www.marketmasters.com.br/#programas): programa contínuo, com entrada a qualquer hora. Inclui tutorias em grupo semanais, checkpoints individuais com especialistas, mentoria 1:1 com Fernanda Face e trilha individualizada (PDI).
+- [Consultoria Estratégica](https://www.marketmasters.com.br/#programas): para diretores e empresários. Diagnóstico, estratégia e implementação de uma operação analítica de marketing, com roadmap de crescimento com dados e execução acompanhada.
+- [Treinamento In-Company](https://www.marketmasters.com.br/#in-company): treinamentos customizados em analytics, growth e dados para times de marketing de empresas de médio e grande porte, presencial ou remoto, com turmas a partir de 8 pessoas.
+
+## Professores e tutores
+
+- Fernanda Face (fundadora): Former Head de Aquisição, Nubank, Brasil, México, Itaú, 99.
+- Kelly Mizutani: Head de Marketing, Banco Neon, Itaú, 99. Mestre em Economia pelo Insper.
+- Janaina Truzzi: CMO as a Service e Consultora, IPT, Novo Nordisk, Associação Brasileira de Startups.
+- Diego Rodrigues: Diretor de Data Strategy for Amazon, AlmapBBDO.
+- Renan Vieira: Group Product Manager de IA, Serena Energia, ex-Amazon, Loft e MIT Fellow.
+- Giovani Rechia: Former Superintendente de Crédito Itaú e Senior Manager de Business Analytics, Nubank.
+- Taciana Serafim: Diretora de Marketing da Looptimize e Presidente e fundadora do maior grupo de CRO do Brasil.
+
+## Contato
+
+- [Fale com um consultor](https://www.marketmasters.com.br/#contato): formulário para indicação do programa mais adequado.
+- E-mail: fer@fernandaface.com.br
+- Telefone/WhatsApp: +55 11 93503-1572
